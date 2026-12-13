@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "online.sheenbazaar.app",
+      "sha256_cert_fingerprints": [
+        "5B:87:13:1E:2E:CF:51:84:E0:0C:BD:02:C6:62:01:A8:AA:46:8A:45:87:EC:B4:8A:CB:A4:88:7D:89:26:7C:E0"
+      ]
+    }
+  }
+]
