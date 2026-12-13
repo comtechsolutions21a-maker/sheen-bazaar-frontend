@@ -23,6 +23,7 @@ import AdminGate from './pages/AdminGate';
 import Wishlist from './pages/Wishlist';
 import Profile from './pages/Profile';
 import HelpCenter from './pages/HelpCenter';
+import Policies from './pages/Policies';
 import ReferEarn from './pages/ReferEarn';
 import Compare from './pages/Compare';
 import BottomNav from './components/BottomNav';
@@ -71,6 +72,12 @@ export default function App() {
           <Route path="/wishlist" element={<ProtectedRoute><Wishlist /></ProtectedRoute>} />
           <Route path="/profile" element={<ProtectedRoute><Profile /></ProtectedRoute>} />
           <Route path="/help" element={<HelpCenter />} />
+          <Route path="/privacy-policy" element={<Policies />} />
+          <Route path="/privacy" element={<Policies />} />
+          <Route path="/terms" element={<Policies />} />
+          <Route path="/refund-policy" element={<Policies />} />
+          <Route path="/shipping-policy" element={<Policies />} />
+          <Route path="/delete-account" element={<Policies />} />
           <Route path="/refer-earn" element={<ProtectedRoute><ReferEarn /></ProtectedRoute>} />
           <Route path="/compare" element={<Compare />} />
           <Route path="/offers" element={<Offers />} />

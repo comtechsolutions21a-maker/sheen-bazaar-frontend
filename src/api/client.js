@@ -54,6 +54,7 @@ export const api = {
   readAllNotifications: () => request('/me/notifications/read-all', { method: 'POST', auth: true }),
   readNotification: (id) => request(`/me/notifications/${id}/read`, { method: 'POST', auth: true }),
   clearNotifications: () => request('/me/notifications', { method: 'DELETE', auth: true }),
+  deleteMyAccount: (confirm) => request('/me/delete-account', { method: 'POST', body: { confirm }, auth: true }),
   syncWishlist: (ids, merge = false) => request('/me/wishlist', { method: 'PUT', body: { ids, merge }, auth: true }),
   wishlistAdd: (id) => request(`/me/wishlist/${id}`, { method: 'POST', auth: true }),
   wishlistRemove: (id) => request(`/me/wishlist/${id}`, { method: 'DELETE', auth: true }),

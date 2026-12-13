@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef } from 'react';
-import { useNavigate, useSearchParams } from 'react-router-dom';
+import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { useSEO } from '../utils/useSEO';
 
@@ -497,7 +497,7 @@ export default function Login() {
           )}
 
           <p style={{ textAlign: 'center', fontSize: 11, color: '#B0A0AC', marginTop: 18, marginBottom: 0, lineHeight: 1.6 }}>
-            By continuing, you agree to Sheen Bazaar's Terms & Privacy Policy
+            By continuing, you agree to Sheen Bazaar's <Link to="/terms" style={{ color: 'inherit', textDecoration: 'underline' }}>Terms</Link> & <Link to="/privacy-policy" style={{ color: 'inherit', textDecoration: 'underline' }}>Privacy Policy</Link>
           </p>
         </div>
       </div>

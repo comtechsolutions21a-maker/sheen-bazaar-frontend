@@ -252,6 +252,9 @@ export default function Profile() {
       )}
 
       <button onClick={logout} style={{ width: '100%', padding: '14px', background: '#fee2e2', color: '#dc2626', border: 'none', borderRadius: 12, fontWeight: 700, fontSize: 14, cursor: 'pointer' }}>🚪 Log Out</button>
+      <div style={{ textAlign: 'center', marginTop: 14, fontSize: 12.5 }}>
+        <Link to="/privacy-policy" style={{ color: '#8A7A87' }}>Privacy Policy</Link> · <Link to="/terms" style={{ color: '#8A7A87' }}>Terms</Link> · <Link to="/delete-account" style={{ color: '#C62828' }}>Delete my account</Link>
+      </div>
     </div>
   );
 }

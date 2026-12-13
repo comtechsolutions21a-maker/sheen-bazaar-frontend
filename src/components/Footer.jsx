@@ -57,10 +57,13 @@ export default function Footer() {
             <h4>Help</h4>
             <ul>
               <li><Link to="/orders">Track Order</Link></li>
-              <li><Link to="/help">Returns & Refunds</Link></li>
-              <li><Link to="/help">Shipping Info</Link></li>
+              <li><Link to="/refund-policy">Returns & Refunds</Link></li>
+              <li><Link to="/shipping-policy">Shipping Info</Link></li>
               <li><a href={`mailto:${social?.supportEmail || 'support@sheenbazaar.online'}`}>Contact Us</a></li>
               <li><Link to="/help">FAQ</Link></li>
+              <li><Link to="/privacy-policy">Privacy Policy</Link></li>
+              <li><Link to="/terms">Terms & Conditions</Link></li>
+              <li><Link to="/delete-account">Delete Account</Link></li>
             </ul>
           </div>
           <div className="footer-col">
